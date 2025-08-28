@@ -1,0 +1,71 @@
+.todoListUl {
+  flex: 1;
+  padding: 1rem;
+  width: max(50%, 320px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-gutter: stable both-edges;
+  scrollbar-color: var(--col-primary-withOpacity) transparent;
+  scroll-behavior: smooth;
+
+  & ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    & li {
+      padding: 2rem;
+      border-radius: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      background-color: var(--col-primary-withOpacity);
+
+      & label {
+        font-size: 1.3rem;
+        font-weight: 500;
+        cursor: pointer;
+        user-select: none;
+        word-wrap: break-word;
+      }
+
+      & .options-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        & button {
+          display: flex;
+          place-content: center;
+          background-color: transparent;
+          border: none;
+          cursor: pointer;
+
+          & svg:hover {
+            fill: var(--col-primary);
+          }
+        }
+
+        & input {
+          width: 24px;
+          height: 24px;
+          border-radius: 16px;
+          cursor: pointer;
+
+          &:hover {
+            color: var(--col-primary);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (width < 1000px) {
+  .todoListUl {
+    width: 90%;
+  }
+}

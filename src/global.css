@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+:root {
+  --col-surface: #191a1a;
+  --col-primary: #dd33fa;
+  --col-primary-withOpacity: #dd33fa25;
+  --col-green-withOpacity: #5eff5e25;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: var(--col-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  width: 100%;
+}
+
+pre {
+  padding: 0.5rem 0 0.8rem 0;
+
+  a:hover {
+    color: var(--col-primary);
+  }
+}
