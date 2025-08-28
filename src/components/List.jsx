@@ -44,6 +44,7 @@ export default function List({ todoList, updateTaskState, deleteTask }) {
                   <input
                     type="checkbox"
                     name="taskCheckBox"
+                    checked={task.isDone}
                     id={task.id}
                     onChange={onCheckChange}
                   />
